@@ -1,0 +1,166 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > EstabelecimentoResponseDTO</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.eti.qualaboa.estabelecimento.dto</a>
+</div>
+
+<h1>Coverage Summary for Class: EstabelecimentoResponseDTO (com.eti.qualaboa.estabelecimento.dto)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">EstabelecimentoResponseDTO</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (2/2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (27/27)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.eti.qualaboa.estabelecimento.dto;
+&nbsp;
+&nbsp;import com.eti.qualaboa.endereco.Endereco;
+&nbsp;import com.eti.qualaboa.estabelecimento.model.Estabelecimento;
+&nbsp;import lombok.Getter;
+&nbsp;import lombok.Setter;
+&nbsp;
+&nbsp;import java.util.List;
+&nbsp;@Getter
+&nbsp;@Setter
+&nbsp;public class EstabelecimentoResponseDTO {
+&nbsp;    private Long idEstabelecimento;
+&nbsp;    private String nome;
+&nbsp;    private String email;
+&nbsp;    private String categoria;
+&nbsp;    private String descricao;
+&nbsp;    private String telefone;
+&nbsp;    private Boolean parceiro;
+&nbsp;    private String placeId;
+&nbsp;    private Double latitude;
+&nbsp;    private Double longitude;
+&nbsp;    private String enderecoFormatado;
+&nbsp;    private Endereco endereco;
+&nbsp;    private Double classificacao;
+&nbsp;    private List&lt;String&gt; conveniencias;
+&nbsp;    private String fotoUrl;
+&nbsp;
+&nbsp;    public EstabelecimentoResponseDTO(Long id, String nome, String email, String categoria,
+&nbsp;                                      String descricao, String telefone, Boolean parceiro,
+&nbsp;                                      String placeId, Double latitude, Double longitude,
+&nbsp;                                      String enderecoFormatado, Endereco endereco, Double classificacao,
+<b class="fc">&nbsp;                                      List&lt;String&gt; conveniencias) {</b>
+<b class="fc">&nbsp;        this.idEstabelecimento = id;</b>
+<b class="fc">&nbsp;        this.nome = nome;</b>
+<b class="fc">&nbsp;        this.email = email;</b>
+<b class="fc">&nbsp;        this.categoria = categoria;</b>
+<b class="fc">&nbsp;        this.descricao = descricao;</b>
+<b class="fc">&nbsp;        this.telefone = telefone;</b>
+<b class="fc">&nbsp;        this.endereco = endereco;</b>
+<b class="fc">&nbsp;        this.classificacao = classificacao;</b>
+<b class="fc">&nbsp;        this.conveniencias = conveniencias;</b>
+<b class="fc">&nbsp;        this.fotoUrl = fotoUrl;</b>
+&nbsp;    }
+&nbsp;
+<b class="fc">&nbsp;    public EstabelecimentoResponseDTO(Estabelecimento estabelecimento) {</b>
+<b class="fc">&nbsp;        this.idEstabelecimento = estabelecimento.getIdEstabelecimento();</b>
+<b class="fc">&nbsp;        this.nome = estabelecimento.getNome();</b>
+<b class="fc">&nbsp;        this.email = estabelecimento.getEmail();</b>
+<b class="fc">&nbsp;        this.categoria = estabelecimento.getCategoria();</b>
+<b class="fc">&nbsp;        this.descricao = estabelecimento.getDescricao();</b>
+<b class="fc">&nbsp;        this.telefone = estabelecimento.getTelefone();</b>
+<b class="fc">&nbsp;        this.parceiro = estabelecimento.getParceiro();</b>
+<b class="fc">&nbsp;        this.placeId = estabelecimento.getPlaceId();</b>
+<b class="fc">&nbsp;        this.latitude = estabelecimento.getLatitude();</b>
+<b class="fc">&nbsp;        this.longitude = estabelecimento.getLongitude();</b>
+<b class="fc">&nbsp;        this.enderecoFormatado = estabelecimento.getEnderecoFormatado();</b>
+<b class="fc">&nbsp;        this.endereco = estabelecimento.getEndereco();</b>
+<b class="fc">&nbsp;        this.classificacao = estabelecimento.getClassificacao();</b>
+<b class="fc">&nbsp;        this.conveniencias = estabelecimento.getConveniencias();</b>
+<b class="fc">&nbsp;        this.fotoUrl = estabelecimento.getFotoUrl();</b>
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2025-11-16 15:03</div>
+</div>
+</body>
+</html>
